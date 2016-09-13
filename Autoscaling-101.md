@@ -47,5 +47,8 @@ validate it. Last, we create the autoscaling stack
 ref autoscaling101.yaml
   
 Now we run the stack  
-`heat stack-create -f autoscaling101.yaml -e environment.yaml autoscaling101`
+`heat stack-create -f autoscaling101.yaml -e environment.yaml autoscaling101`  
+  
+Useful commands:  
+- `ceilometer sample-list -m cpu_util`  
 
