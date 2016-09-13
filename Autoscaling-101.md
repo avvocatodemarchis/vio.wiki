@@ -45,5 +45,7 @@ ref environment.yaml
   
 validate it. Last, we create the autoscaling stack  
 ref autoscaling101.yaml
-
+  
+Now we run the stack  
+`heat stack-create -f autoscaling101.yaml -e environment.yaml autoscaling101`
 
